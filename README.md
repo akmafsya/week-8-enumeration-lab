@@ -1,9 +1,9 @@
 # IKB21403 Vulnerability Analysis  
 ## Chapter 5 Enumeration Lab — Technical Report
 
-**Student Name:** [Your Name]  
-**Student ID:** [Your Student ID]  
-**Class:** [Your Class]  
+**Student Name:** Muhammad Asyraf Hakim Bin Maznan
+**Student ID:** 52215125013
+**Class:** L01-B04
 **Lab:** Chapter 5 Enumeration  
 **Target Machine:** Metasploitable 2  
 **Target IP Address:** `192.168.56.104`  
